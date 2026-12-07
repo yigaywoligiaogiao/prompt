@@ -1,0 +1,211 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // 开发期使用 SQLite；生产环境切换 PostgreSQL 时改为 "postgresql"
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// 用户表（支持邮箱验证码登录，预留手机号与微信登录字段）
+model User {
+  id           String     @id @default(cuid())
+  email        String?    @unique
+  phone        String?    @unique
+  wechatOpenId String?    @unique
+  nickname     String
+  bio          String?
+  avatar       String?
+  role         String     @default("USER") // USER | ADMIN
+  createdAt    DateTime   @default(now())
+  updatedAt    DateTime   @updatedAt
+  favorites    Favorite[]
+  works        Work[]
+}
+
+// 邮箱 / 手机登录验证码表
+model VerificationCode {
+  id        String   @id @default(cuid())
+  target    String   // 邮箱或手机号
+  code      String
+  expiresAt DateTime
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([target, code])
+}
+
+// AI 作品与提示词核心表
+model Work {
+  id             String           @id @default(cuid())
+  title          String
+  type           String           // IMAGE | VIDEO
+  status         String           @default("DRAFT") // DRAFT | PUBLISHED | OFFLINE
+  isFeatured     Boolean          @default(false)
+  mediaUrl       String           // 原图 / 原视频
+  coverUrl       String           // 封面图
+  previewUrl     String?          // 视频低码率预览片段
+  width          Int              @default(1080)
+  height         Int              @default(1920)
+  aspectRatio    String           @default("9:16") // 9:16 | 16:9 | 1:1 | 4:3 | 3:4
+  duration       Float?           // 视频时长（秒）
+  modelId        String
+  model          AiModel          @relation(fields: [modelId], references: [id])
+  modelVersion   String?
+  promptZh       String           // 中文提示词
+  promptEn       String?          // 英文提示词
+  negativePrompt String?          // 负面提示词
+  breakdown      String?          // JSON 字符串：[{category, text, note}]
+  params         String?          // JSON 字符串：{key: value}
+  notes          String?          // 创作笔记（支持 Markdown）
+  sourceNote     String?          // 来源说明（原创 / 投稿 + 作者）
+  testedAt       DateTime?        // 实测日期
+  generateUrl    String?          // 去平台生成跳转链接
+  authorId       String?
+  author         User?            @relation(fields: [authorId], references: [id])
+  viewCount      Int              @default(0)
+  favoriteCount  Int              @default(0)
+  copyCount      Int              @default(0)
+  createdAt      DateTime         @default(now())
+  updatedAt      DateTime         @updatedAt
+  publishedAt    DateTime?
+
+  scenes         WorkScene[]
+  styles         WorkStyle[]
+  tags           WorkTag[]
+  references     WorkReference[]
+  favorites      Favorite[]
+  collections    CollectionWork[]
+  reports        Report[]
+
+  @@index([status, type, publishedAt])
+  @@index([modelId])
+  @@index([isFeatured])
+}
+
+// AI 模型表
+model AiModel {
+  id             String   @id @default(cuid())
+  name           String
+  slug           String   @unique
+  logo           String?
+  officialUrl    String?
+  supportedTypes String   @default("VIDEO,IMAGE") // 逗号分隔：VIDEO,IMAGE
+  sortOrder      Int      @default(0)
+  works          Work[]
+}
+
+// 场景分类表
+model Scene {
+  id          String      @id @default(cuid())
+  name        String
+  slug        String      @unique
+  description String?
+  cover       String?
+  sortOrder   Int         @default(0)
+  works       WorkScene[]
+}
+
+// 风格分类表
+model Style {
+  id        String      @id @default(cuid())
+  name      String
+  slug      String      @unique
+  cover     String?
+  sortOrder Int         @default(0)
+  works     WorkStyle[]
+}
+
+// 标签表
+model Tag {
+  id    String    @id @default(cuid())
+  name  String    @unique
+  works WorkTag[]
+}
+
+// 多对多中间表：作品-场景
+model WorkScene {
+  workId  String
+  sceneId String
+  work    Work   @relation(fields: [workId], references: [id], onDelete: Cascade)
+  scene   Scene  @relation(fields: [sceneId], references: [id], onDelete: Cascade)
+
+  @@id([workId, sceneId])
+}
+
+// 多对多中间表：作品-风格
+model WorkStyle {
+  workId  String
+  styleId String
+  work    Work   @relation(fields: [workId], references: [id], onDelete: Cascade)
+  style   Style  @relation(fields: [styleId], references: [id], onDelete: Cascade)
+
+  @@id([workId, styleId])
+}
+
+// 多对多中间表：作品-标签
+model WorkTag {
+  workId String
+  tagId  String
+  work   Work   @relation(fields: [workId], references: [id], onDelete: Cascade)
+  tag    Tag    @relation(fields: [tagId], references: [id], onDelete: Cascade)
+
+  @@id([workId, tagId])
+}
+
+// 参考图 / 视频首帧图
+model WorkReference {
+  id     String @id @default(cuid())
+  workId String
+  url    String
+  label  String?
+  sort   Int    @default(0)
+  work   Work   @relation(fields: [workId], references: [id], onDelete: Cascade)
+}
+
+// 用户收藏表
+model Favorite {
+  userId    String
+  workId    String
+  createdAt DateTime @default(now())
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  work      Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+
+  @@id([userId, workId])
+}
+
+// 专题合集表
+model Collection {
+  id          String           @id @default(cuid())
+  title       String
+  slug        String           @unique
+  cover       String?
+  description String?
+  sortOrder   Int              @default(0)
+  createdAt   DateTime         @default(now())
+  works       CollectionWork[]
+}
+
+// 多对多中间表：合集-作品
+model CollectionWork {
+  collectionId String
+  workId       String
+  sortOrder    Int        @default(0)
+  collection   Collection @relation(fields: [collectionId], references: [id], onDelete: Cascade)
+  work         Work       @relation(fields: [workId], references: [id], onDelete: Cascade)
+
+  @@id([collectionId, workId])
+}
+
+// 举报与版权投诉表
+model Report {
+  id        String   @id @default(cuid())
+  workId    String
+  type      String   @default("COPYRIGHT") // COPYRIGHT | INAPPROPRIATE | BROKEN | OTHER
+  reason    String
+  contact   String?
+  status    String   @default("pending") // pending | resolved | dismissed
+  createdAt DateTime @default(now())
+  work      Work     @relation(fields: [workId], references: [id], onDelete: Cascade)
+}

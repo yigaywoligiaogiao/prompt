@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#D1FAE5" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D1FAE5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <circle cx="624" cy="156" r="144" fill="#D1FAE5" fill-opacity="0.12"/>
+  <circle cx="176" cy="432" r="108" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="56" y="42" width="128" height="32" rx="16" fill="#000000" fill-opacity="0.32"/>
+  <text x="120" y="63" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="600" text-anchor="middle">AI 图片</text>
+  <text x="64" y="480" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="33" font-weight="700">手冲精品咖啡馆极简木质室内</text>
+  <text x="64" y="514" fill="#D1FAE5" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="19" opacity="0.92">Midjourney v6.1 · 4:3</text>
+</svg>

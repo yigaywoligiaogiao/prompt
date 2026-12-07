@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "work-v01",
+    "title": "香水玻璃瓶水花慢动作广告",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v01.svg",
+    "coverUrl": "/placeholders/work-v01.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "kling",
+    "modelVersion": "可灵 1.6 Pro",
+    "promptZh": "一瓶晶莹剔透的琥珀色玻璃香水瓶悬浮在深蓝水面之上，晶莹水花向四周慢动作飞溅，极简商业广告风格，微距特写镜头，柔和顶光勾勒玻璃边缘折射光泽，镜头缓慢围绕瓶身推近。",
+    "promptEn": "A crystal-clear amber glass perfume bottle levitating above deep blue water, glistening water splashes exploding outward in slow motion, minimalist commercial style, macro close-up, soft top rim light highlighting glass refraction, slow orbital dolly-in camera movement.",
+    "negativePrompt": "文字, 水印, 模糊, 畸变瓶身, 杂乱背景",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "一瓶晶莹剔透的琥珀色玻璃香水瓶",
+        "note": "明确材质与色调，增强高级感"
+      },
+      {
+        "category": "场景",
+        "text": "悬浮在深蓝水面之上，晶莹水花向四周慢动作飞溅",
+        "note": "交代空间环境与核心动态"
+      },
+      {
+        "category": "风格",
+        "text": "极简商业广告风格",
+        "note": "锚定整体画面质感"
+      },
+      {
+        "category": "镜头",
+        "text": "微距特写镜头",
+        "note": "突出产品细节与水珠质感"
+      },
+      {
+        "category": "光线",
+        "text": "柔和顶光勾勒玻璃边缘折射光泽",
+        "note": "玻璃材质必须强调轮廓光与折射"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头缓慢围绕瓶身推近",
+        "note": "可灵对环绕+推进组合响应稳定"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "时长": "5s",
+      "分辨率": "1080×1920",
+      "运动幅度": "0.65",
+      "CFG": "7.0",
+      "Seed": "482910"
+    },
+    "notes": "实测可灵 1.6 Pro 高品质模式一次出片率极高。若瓶身出现多余英文字母，可在负面词中加强 logo, text, label。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 12,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "产品展示",
+      "慢动作",
+      "广告镜头",
+      "流体"
+    ],
+    "viewCount": 1200,
+    "favoriteCount": 416,
+    "copyCount": 930
+  },
+  {
+    "id": "work-v02",
+    "title": "江南烟雨油纸伞古风女子回眸",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v02.svg",
+    "coverUrl": "/placeholders/work-v02.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.0 Pro",
+    "promptZh": "一位身着素雅青衫的古风女子撑着油纸伞，站在细雨蒙蒙的江南青石板小巷中回眸一笑，新中式电影美学，中近景镜头，阴天柔光映衬水雾朦胧感，镜头缓缓向人物面部推进，发丝与雨滴自然飘落。",
+    "promptEn": "A classical Chinese woman in an elegant pale cyan hanfu holding an oiled-paper umbrella, turning back with a gentle smile in a misty Jiangnan flagstone alley during light rain, neo-Chinese cinematic aesthetic, medium close-up, soft overcast diffused lighting, slow push-in toward her face with natural falling raindrops.",
+    "negativePrompt": "现代建筑, 塑料伞, 过曝, 僵硬表情, 多余手指",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "一位身着素雅青衫的古风女子撑着油纸伞",
+        "note": "服饰配色克制更容易出高级古风"
+      },
+      {
+        "category": "场景",
+        "text": "站在细雨蒙蒙的江南青石板小巷中回眸一笑",
+        "note": "限定地域元素与人物动作"
+      },
+      {
+        "category": "风格",
+        "text": "新中式电影美学",
+        "note": "避免廉价影楼风"
+      },
+      {
+        "category": "镜头",
+        "text": "中近景镜头",
+        "note": "兼顾人物神态与环境氛围"
+      },
+      {
+        "category": "光线",
+        "text": "阴天柔光映衬水雾朦胧感",
+        "note": "江南雨景的核心氛围来源"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头缓缓向人物面部推进",
+        "note": "缓慢推镜配合回眸更有情绪张力"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "时长": "5s",
+      "分辨率": "1080×1920",
+      "运动幅度": "0.5",
+      "帧率": "24fps"
+    },
+    "notes": "即梦 2.0 Pro 对中文古风意象理解极佳，建议先用文生图固定人物颜值作为首帧，再图生视频。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 18,
+    "sceneSlug": "guofeng",
+    "styleSlug": "ink-chinese",
+    "tags": [
+      "国风",
+      "运镜",
+      "雨景",
+      "人像"
+    ],
+    "viewCount": 1383,
+    "favoriteCount": 405,
+    "copyCount": 906
+  },
+  {
+    "id": "work-v03",
+    "title": "赛博朋克雨夜霓虹机车追逐",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v03.svg",
+    "coverUrl": "/placeholders/work-v03.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 10,
+    "modelSlug": "sora",
+    "modelVersion": "Sora Turbo",
+    "promptZh": "一名身穿反光战术夹克的骑手驾驶未来感霓虹机车，在暴雨倾盆的赛博朋克高架桥上高速穿梭，银翼杀手电影风格，低机位广角跟拍镜头，青色与洋红色全息广告牌在湿漉地面倒映闪烁，镜头贴地高速追踪并轻微晃动。",
+    "promptEn": "A rider in a reflective tactical jacket speeding on a futuristic neon motorcycle across a rain-drenched cyberpunk overpass, Blade Runner cinematic style, low-angle wide tracking shot, cyan and magenta holographic billboards reflecting on wet asphalt, high-speed ground-level tracking camera with subtle handheld shake.",
+    "negativePrompt": "卡通, 昼间强光, 静止画面, 变形车轮",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "一名身穿反光战术夹克的骑手驾驶未来感霓虹机车",
+        "note": "反光材质能吃住霓虹环境光"
+      },
+      {
+        "category": "场景",
+        "text": "在暴雨倾盆的赛博朋克高架桥上高速穿梭",
+        "note": "湿润路面是赛博朋克出片关键"
+      },
+      {
+        "category": "风格",
+        "text": "银翼杀手电影风格",
+        "note": "明确色彩与胶片质感参考"
+      },
+      {
+        "category": "镜头",
+        "text": "低机位广角跟拍镜头",
+        "note": "拉大透视增强速度压迫感"
+      },
+      {
+        "category": "光线",
+        "text": "青色与洋红色全息广告牌在湿漉地面倒映闪烁",
+        "note": "经典冷暖撞色方案"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头贴地高速追踪并轻微晃动",
+        "note": "轻微手持抖动极大提升真实感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "时长": "10s",
+      "分辨率": "1920×1080",
+      "帧率": "24fps",
+      "运动幅度": "高"
+    },
+    "notes": "Sora 生成 10 秒高速动态时，保持单一核心主体（机车）可显著降低背景建筑崩坏概率。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 25,
+    "sceneSlug": "short-drama",
+    "styleSlug": "cyberpunk",
+    "tags": [
+      "赛博朋克",
+      "运镜",
+      "追逐",
+      "短剧"
+    ],
+    "viewCount": 1566,
+    "favoriteCount": 394,
+    "copyCount": 882
+  },
+  {
+    "id": "work-v04",
+    "title": "无线降噪耳机悬浮拆解展示",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v04.svg",
+    "coverUrl": "/placeholders/work-v04.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 5,
+    "modelSlug": "kling",
+    "modelVersion": "可灵 1.6 Pro",
+    "promptZh": "一副哑光钛灰色头戴式无线降噪耳机悬浮在纯黑极简空间中，金属转轴与声学单元在空中精密展开拆解，苹果发布会工业广告风格，标准特写镜头，冷白轮廓光勾勒金属拉丝纹理，镜头平稳360度环绕。",
+    "promptEn": "A pair of matte titanium-gray wireless noise-canceling headphones floating in a minimalist pitch-black studio, precision exploded-view animation revealing acoustic drivers and metal hinges, Apple keynote commercial style, close-up product shot, crisp cool rim lighting accenting brushed aluminum texture, smooth 360-degree orbital camera.",
+    "negativePrompt": "廉价塑料感, 杂乱背景, 过曝高光, 畸变文字",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "一副哑光钛灰色头戴式无线降噪耳机",
+        "note": "精确到表面工艺：哑光钛灰"
+      },
+      {
+        "category": "场景",
+        "text": "悬浮在纯黑极简空间中，金属转轴与声学单元在空中精密展开拆解",
+        "note": "爆炸图动态极具科技说服力"
+      },
+      {
+        "category": "风格",
+        "text": "苹果发布会工业广告风格",
+        "note": "顶级3C视觉参照"
+      },
+      {
+        "category": "镜头",
+        "text": "标准特写镜头",
+        "note": "减少广角畸变，保持工业线条笔直"
+      },
+      {
+        "category": "光线",
+        "text": "冷白轮廓光勾勒金属拉丝纹理",
+        "note": "暗底+轮廓光凸显高级质感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳360度环绕",
+        "note": "稳定匀速环绕适合电商主图视频"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "时长": "5s",
+      "分辨率": "1920×1080",
+      "运动幅度": "0.55",
+      "Seed": "901234"
+    },
+    "notes": "若用于自家产品，强烈建议上传白底或黑底实拍产品图做图生视频，避免外观走样。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 8,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "产品展示",
+      "3D渲染",
+      "科技感",
+      "电商"
+    ],
+    "viewCount": 1749,
+    "favoriteCount": 383,
+    "copyCount": 858
+  },
+  {
+    "id": "work-v05",
+    "title": "长安夜市灯笼长镜头穿梭",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v05.svg",
+    "coverUrl": "/placeholders/work-v05.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 10,
+    "modelSlug": "hailuo",
+    "modelVersion": "海螺 video-01",
+    "promptZh": "繁华的大唐长安上元节夜市，朱红廊柱间挂满层层叠叠的暖黄宫灯，身着襦裙的游人熙熙攘攘，宏大古装历史大片风格，航拍一镜到底镜头，万家灯火与烟花映照夜空暖金色光晕，镜头从高空俯冲穿过牌坊贴近人群。",
+    "promptEn": "A bustling Tang Dynasty Chang'an Lantern Festival night market, layers of warm glowing palace lanterns hanging between vermilion pillars, crowds in traditional hanfu strolling below, epic historical cinema style, continuous FPV drone one-take shot, warm golden glow of thousands of lanterns and distant fireworks, camera swooping down through the ceremonial archway.",
+    "negativePrompt": "现代电线, 汽车, 荧光色, 画面卡顿",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "繁华的大唐长安上元节夜市，朱红廊柱间挂满层层叠叠的暖黄宫灯",
+        "note": "建立宏大视觉锚点"
+      },
+      {
+        "category": "场景",
+        "text": "身着襦裙的游人熙熙攘攘",
+        "note": "增加烟火气与生命力"
+      },
+      {
+        "category": "风格",
+        "text": "宏大古装历史大片风格",
+        "note": "类似《长安十二时辰》质感"
+      },
+      {
+        "category": "镜头",
+        "text": "航拍一镜到底镜头",
+        "note": "强空间纵深感"
+      },
+      {
+        "category": "光线",
+        "text": "万家灯火与烟花映照夜空暖金色光晕",
+        "note": "统一暖金色主调"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头从高空俯冲穿过牌坊贴近人群",
+        "note": "明确起幅与落幅轨迹"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "时长": "10s",
+      "分辨率": "1280×720",
+      "帧率": "25fps"
+    },
+    "notes": "海螺 video-01 对复杂大场景和穿行运镜控制力非常强，注意不要在人群中要求过多精细人脸特写。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 105,
+    "sceneSlug": "guofeng",
+    "styleSlug": "cinematic",
+    "tags": [
+      "国风",
+      "长镜头",
+      "夜景",
+      "盛唐"
+    ],
+    "viewCount": 1932,
+    "favoriteCount": 372,
+    "copyCount": 834
+  },
+  {
+    "id": "work-v06",
+    "title": "悬疑短剧雨夜电话亭独白",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v06.svg",
+    "coverUrl": "/placeholders/work-v06.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 6,
+    "modelSlug": "vidu",
+    "modelVersion": "Vidu 2.0",
+    "promptZh": "围绕“悬疑短剧雨夜电话亭独白”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 悬疑短剧雨夜电话亭独白, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“悬疑短剧雨夜电话亭独白”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "Vidu 2.0",
+      "时长": "6s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 Vidu 2.0 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 13,
+    "sceneSlug": "short-drama",
+    "styleSlug": "cinematic",
+    "tags": [
+      "短剧",
+      "悬疑",
+      "雨夜",
+      "情绪"
+    ],
+    "viewCount": 2115,
+    "favoriteCount": 361,
+    "copyCount": 810
+  },
+  {
+    "id": "work-v07",
+    "title": "冰美式浓缩咖啡倒入牛奶微距",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v07.svg",
+    "coverUrl": "/placeholders/work-v07.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "kling",
+    "modelVersion": "可灵 1.6",
+    "promptZh": "围绕“冰美式浓缩咖啡倒入牛奶微距”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 冰美式浓缩咖啡倒入牛奶微距, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“冰美式浓缩咖啡倒入牛奶微距”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "可灵 1.6",
+      "时长": "5s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 可灵 1.6 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 15,
+    "sceneSlug": "ad-creative",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "美食",
+      "微距",
+      "流体",
+      "广告镜头"
+    ],
+    "viewCount": 2298,
+    "favoriteCount": 350,
+    "copyCount": 786
+  },
+  {
+    "id": "work-v08",
+    "title": "机甲少女展开光翼起飞瞬间",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": true,
+    "mediaUrl": "/placeholders/work-v08.svg",
+    "coverUrl": "/placeholders/work-v08.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 8,
+    "modelSlug": "vidu",
+    "modelVersion": "Vidu 2.0",
+    "promptZh": "围绕“机甲少女展开光翼起飞瞬间”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 机甲少女展开光翼起飞瞬间, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“机甲少女展开光翼起飞瞬间”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "Vidu 2.0",
+      "时长": "8s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 Vidu 2.0 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 17,
+    "sceneSlug": "character",
+    "styleSlug": "anime-healing",
+    "tags": [
+      "角色设计",
+      "机甲",
+      "二次元",
+      "特效"
+    ],
+    "viewCount": 2481,
+    "favoriteCount": 339,
+    "copyCount": 762
+  },
+  {
+    "id": "work-v09",
+    "title": "新能源汽车穿越沙漠夕阳航拍",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v09.svg",
+    "coverUrl": "/placeholders/work-v09.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 10,
+    "modelSlug": "sora",
+    "modelVersion": "Sora",
+    "promptZh": "围绕“新能源汽车穿越沙漠夕阳航拍”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 新能源汽车穿越沙漠夕阳航拍, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“新能源汽车穿越沙漠夕阳航拍”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "Sora",
+      "时长": "10s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 Sora 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 19,
+    "sceneSlug": "ad-creative",
+    "styleSlug": "cinematic",
+    "tags": [
+      "汽车广告",
+      "航拍",
+      "运镜",
+      "夕阳"
+    ],
+    "viewCount": 2664,
+    "favoriteCount": 328,
+    "copyCount": 738
+  },
+  {
+    "id": "work-v10",
+    "title": "青花瓷茶壶自动沏茶水墨化形",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v10.svg",
+    "coverUrl": "/placeholders/work-v10.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.0",
+    "promptZh": "围绕“青花瓷茶壶自动沏茶水墨化形”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 青花瓷茶壶自动沏茶水墨化形, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“青花瓷茶壶自动沏茶水墨化形”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "即梦 2.0",
+      "时长": "5s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 即梦 2.0 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 21,
+    "sceneSlug": "guofeng",
+    "styleSlug": "ink-chinese",
+    "tags": [
+      "国风",
+      "茶艺",
+      "水墨",
+      "创意"
+    ],
+    "viewCount": 2847,
+    "favoriteCount": 317,
+    "copyCount": 714
+  },
+  {
+    "id": "work-v11",
+    "title": "都市职场短剧女主推门逆光特写",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v11.svg",
+    "coverUrl": "/placeholders/work-v11.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "hailuo",
+    "modelVersion": "海螺 video-01",
+    "promptZh": "围绕“都市职场短剧女主推门逆光特写”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 都市职场短剧女主推门逆光特写, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“都市职场短剧女主推门逆光特写”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "海螺 video-01",
+      "时长": "5s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 海螺 video-01 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 23,
+    "sceneSlug": "short-drama",
+    "styleSlug": "film-retro",
+    "tags": [
+      "短剧",
+      "逆光",
+      "职场",
+      "人物特写"
+    ],
+    "viewCount": 3030,
+    "favoriteCount": 306,
+    "copyCount": 690
+  },
+  {
+    "id": "work-v12",
+    "title": "运动跑鞋踩水炸裂动态展示",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v12.svg",
+    "coverUrl": "/placeholders/work-v12.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "kling",
+    "modelVersion": "可灵 1.6 Pro",
+    "promptZh": "围绕“运动跑鞋踩水炸裂动态展示”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 运动跑鞋踩水炸裂动态展示, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“运动跑鞋踩水炸裂动态展示”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "可灵 1.6 Pro",
+      "时长": "5s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 可灵 1.6 Pro 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 25,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "cyberpunk",
+    "tags": [
+      "产品展示",
+      "运动鞋",
+      "高速摄影",
+      "电商"
+    ],
+    "viewCount": 3213,
+    "favoriteCount": 295,
+    "copyCount": 666
+  },
+  {
+    "id": "work-v13",
+    "title": "奇幻森林发光萤火虫环绕鹿群",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v13.svg",
+    "coverUrl": "/placeholders/work-v13.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 12,
+    "modelSlug": "sora",
+    "modelVersion": "Sora",
+    "promptZh": "围绕“奇幻森林发光萤火虫环绕鹿群”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 奇幻森林发光萤火虫环绕鹿群, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“奇幻森林发光萤火虫环绕鹿群”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "Sora",
+      "时长": "12s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 Sora 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 27,
+    "sceneSlug": "ad-creative",
+    "styleSlug": "dark-fantasy",
+    "tags": [
+      "奇幻",
+      "自然",
+      "光影",
+      "治愈"
+    ],
+    "viewCount": 3396,
+    "favoriteCount": 284,
+    "copyCount": 642
+  },
+  {
+    "id": "work-v14",
+    "title": "小橘猫在京都电车窗边打盹",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v14.svg",
+    "coverUrl": "/placeholders/work-v14.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": 5,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.0",
+    "promptZh": "围绕“小橘猫在京都电车窗边打盹”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 小橘猫在京都电车窗边打盹, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“小橘猫在京都电车窗边打盹”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "即梦 2.0",
+      "时长": "5s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 即梦 2.0 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 29,
+    "sceneSlug": "character",
+    "styleSlug": "anime-healing",
+    "tags": [
+      "宠物",
+      "治愈",
+      "日系",
+      "微风"
+    ],
+    "viewCount": 3579,
+    "favoriteCount": 273,
+    "copyCount": 618
+  },
+  {
+    "id": "work-v15",
+    "title": "极简建筑光影随时间推移流动",
+    "type": "VIDEO",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-v15.svg",
+    "coverUrl": "/placeholders/work-v15.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": 8,
+    "modelSlug": "hailuo",
+    "modelVersion": "海螺 video-01",
+    "promptZh": "围绕“极简建筑光影随时间推移流动”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用电影级中近景构图，自然体积光与细腻明暗过渡凸显质感，镜头平稳缓慢推进并伴随微弱环境动态。",
+    "promptEn": "Highly detailed visual composition of 极简建筑光影随时间推移流动, rich atmospheric environment, commercial studio-grade aesthetic, cinematic medium close-up, volumetric lighting, smooth slow dolly-in camera motion.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“极简建筑光影随时间推移流动”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "电影级中近景",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      },
+      {
+        "category": "运镜",
+        "text": "镜头平稳缓慢推进并伴随微弱环境动态",
+        "note": "保持主体稳定同时增加画面呼吸感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "海螺 video-01",
+      "时长": "8s",
+      "分辨率": "1080P",
+      "运动幅度": "适中"
+    },
+    "notes": "使用 海螺 video-01 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 31,
+    "sceneSlug": "architecture",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "建筑",
+      "延时摄影",
+      "极简",
+      "光影"
+    ],
+    "viewCount": 3762,
+    "favoriteCount": 262,
+    "copyCount": 594
+  },
+  {
+    "id": "work-i01",
+    "title": "高端护肤精华液冰块微距海报",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i01.svg",
+    "coverUrl": "/placeholders/work-i01.svg",
+    "previewUrl": null,
+    "width": 600,
+    "height": 800,
+    "aspectRatio": "3:4",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney v6.1",
+    "promptZh": "围绕“高端护肤精华液冰块微距海报”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 高端护肤精华液冰块微距海报, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“高端护肤精华液冰块微距海报”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "3:4",
+      "模型版本": "Midjourney v6.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312055"
+    },
+    "notes": "使用 Midjourney v6.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 33,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "产品展示",
+      "美妆",
+      "电商海报",
+      "微距"
+    ],
+    "viewCount": 3945,
+    "favoriteCount": 251,
+    "copyCount": 570
+  },
+  {
+    "id": "work-i02",
+    "title": "宋代点茶仕女工笔重彩插画",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i02.svg",
+    "coverUrl": "/placeholders/work-i02.svg",
+    "previewUrl": null,
+    "width": 600,
+    "height": 800,
+    "aspectRatio": "3:4",
+    "duration": null,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.1",
+    "promptZh": "围绕“宋代点茶仕女工笔重彩插画”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 宋代点茶仕女工笔重彩插画, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“宋代点茶仕女工笔重彩插画”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "3:4",
+      "模型版本": "即梦 2.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312192"
+    },
+    "notes": "使用 即梦 2.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 110,
+    "sceneSlug": "guofeng",
+    "styleSlug": "ink-chinese",
+    "tags": [
+      "国风",
+      "宋代",
+      "插画",
+      "东方美学"
+    ],
+    "viewCount": 4128,
+    "favoriteCount": 240,
+    "copyCount": 546
+  },
+  {
+    "id": "work-i03",
+    "title": "盲盒潮玩宇航员小熊三视图",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i03.svg",
+    "coverUrl": "/placeholders/work-i03.svg",
+    "previewUrl": null,
+    "width": 720,
+    "height": 720,
+    "aspectRatio": "1:1",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney v6.1",
+    "promptZh": "围绕“盲盒潮玩宇航员小熊三视图”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 盲盒潮玩宇航员小熊三视图, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“盲盒潮玩宇航员小熊三视图”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "1:1",
+      "模型版本": "Midjourney v6.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312329"
+    },
+    "notes": "使用 Midjourney v6.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 37,
+    "sceneSlug": "character",
+    "styleSlug": "pixar-3d",
+    "tags": [
+      "角色设计",
+      "潮玩",
+      "三视图",
+      "3D渲染"
+    ],
+    "viewCount": 4311,
+    "favoriteCount": 229,
+    "copyCount": 522
+  },
+  {
+    "id": "work-i04",
+    "title": "新中式庭院雪落红梅建筑摄影",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i04.svg",
+    "coverUrl": "/placeholders/work-i04.svg",
+    "previewUrl": null,
+    "width": 800,
+    "height": 600,
+    "aspectRatio": "4:3",
+    "duration": null,
+    "modelSlug": "flux",
+    "modelVersion": "Flux.1 Pro",
+    "promptZh": "围绕“新中式庭院雪落红梅建筑摄影”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 新中式庭院雪落红梅建筑摄影, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“新中式庭院雪落红梅建筑摄影”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "4:3",
+      "模型版本": "Flux.1 Pro",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312466"
+    },
+    "notes": "使用 Flux.1 Pro 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 39,
+    "sceneSlug": "architecture",
+    "styleSlug": "cinematic",
+    "tags": [
+      "建筑",
+      "新中式",
+      "雪景",
+      "摄影"
+    ],
+    "viewCount": 4494,
+    "favoriteCount": 218,
+    "copyCount": 498
+  },
+  {
+    "id": "work-i05",
+    "title": "港风胶片霓虹茶餐厅人物肖像",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i05.svg",
+    "coverUrl": "/placeholders/work-i05.svg",
+    "previewUrl": null,
+    "width": 600,
+    "height": 800,
+    "aspectRatio": "3:4",
+    "duration": null,
+    "modelSlug": "flux",
+    "modelVersion": "Flux.1 Dev",
+    "promptZh": "围绕“港风胶片霓虹茶餐厅人物肖像”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 港风胶片霓虹茶餐厅人物肖像, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“港风胶片霓虹茶餐厅人物肖像”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "3:4",
+      "模型版本": "Flux.1 Dev",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312603"
+    },
+    "notes": "使用 Flux.1 Dev 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 41,
+    "sceneSlug": "short-drama",
+    "styleSlug": "film-retro",
+    "tags": [
+      "港风",
+      "胶片",
+      "人像",
+      "霓虹"
+    ],
+    "viewCount": 4677,
+    "favoriteCount": 207,
+    "copyCount": 474
+  },
+  {
+    "id": "work-i06",
+    "title": "国潮中秋月饼礼盒立体视觉海报",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i06.svg",
+    "coverUrl": "/placeholders/work-i06.svg",
+    "previewUrl": null,
+    "width": 600,
+    "height": 800,
+    "aspectRatio": "3:4",
+    "duration": null,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.1",
+    "promptZh": "围绕“国潮中秋月饼礼盒立体视觉海报”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 国潮中秋月饼礼盒立体视觉海报, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“国潮中秋月饼礼盒立体视觉海报”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "3:4",
+      "模型版本": "即梦 2.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312740"
+    },
+    "notes": "使用 即梦 2.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 43,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "ink-chinese",
+    "tags": [
+      "国潮",
+      "包装设计",
+      "电商海报",
+      "节日"
+    ],
+    "viewCount": 4860,
+    "favoriteCount": 196,
+    "copyCount": 450
+  },
+  {
+    "id": "work-i07",
+    "title": "赛博重庆洪崖洞雨夜俯瞰概念图",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i07.svg",
+    "coverUrl": "/placeholders/work-i07.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney v6.1",
+    "promptZh": "围绕“赛博重庆洪崖洞雨夜俯瞰概念图”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 赛博重庆洪崖洞雨夜俯瞰概念图, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“赛博重庆洪崖洞雨夜俯瞰概念图”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "Midjourney v6.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "312877"
+    },
+    "notes": "使用 Midjourney v6.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 45,
+    "sceneSlug": "architecture",
+    "styleSlug": "cyberpunk",
+    "tags": [
+      "赛博朋克",
+      "概念设计",
+      "城市夜景",
+      "重庆"
+    ],
+    "viewCount": 5043,
+    "favoriteCount": 185,
+    "copyCount": 426
+  },
+  {
+    "id": "work-i08",
+    "title": "暗黑奇幻女剑士废墟立绘设定",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i08.svg",
+    "coverUrl": "/placeholders/work-i08.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": null,
+    "modelSlug": "flux",
+    "modelVersion": "Flux.1 Pro",
+    "promptZh": "围绕“暗黑奇幻女剑士废墟立绘设定”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 暗黑奇幻女剑士废墟立绘设定, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“暗黑奇幻女剑士废墟立绘设定”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "Flux.1 Pro",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313014"
+    },
+    "notes": "使用 Flux.1 Pro 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 110,
+    "sceneSlug": "character",
+    "styleSlug": "dark-fantasy",
+    "tags": [
+      "角色设计",
+      "奇幻",
+      "游戏原画",
+      "立绘"
+    ],
+    "viewCount": 5226,
+    "favoriteCount": 174,
+    "copyCount": 402
+  },
+  {
+    "id": "work-i09",
+    "title": "手冲精品咖啡馆极简木质室内",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i09.svg",
+    "coverUrl": "/placeholders/work-i09.svg",
+    "previewUrl": null,
+    "width": 800,
+    "height": 600,
+    "aspectRatio": "4:3",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney v6.1",
+    "promptZh": "围绕“手冲精品咖啡馆极简木质室内”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 手冲精品咖啡馆极简木质室内, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“手冲精品咖啡馆极简木质室内”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "4:3",
+      "模型版本": "Midjourney v6.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313151"
+    },
+    "notes": "使用 Midjourney v6.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 49,
+    "sceneSlug": "architecture",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "室内设计",
+      "咖啡馆",
+      "极简",
+      "自然光"
+    ],
+    "viewCount": 5409,
+    "favoriteCount": 163,
+    "copyCount": 378
+  },
+  {
+    "id": "work-i10",
+    "title": "夏日气泡水水果飞溅创意广告图",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i10.svg",
+    "coverUrl": "/placeholders/work-i10.svg",
+    "previewUrl": null,
+    "width": 600,
+    "height": 800,
+    "aspectRatio": "3:4",
+    "duration": null,
+    "modelSlug": "flux",
+    "modelVersion": "Flux.1 Pro",
+    "promptZh": "围绕“夏日气泡水水果飞溅创意广告图”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 夏日气泡水水果飞溅创意广告图, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“夏日气泡水水果飞溅创意广告图”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "3:4",
+      "模型版本": "Flux.1 Pro",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313288"
+    },
+    "notes": "使用 Flux.1 Pro 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 51,
+    "sceneSlug": "ad-creative",
+    "styleSlug": "minimal-commercial",
+    "tags": [
+      "广告创意",
+      "饮品",
+      "商业摄影",
+      "清爽"
+    ],
+    "viewCount": 5592,
+    "favoriteCount": 152,
+    "copyCount": 354
+  },
+  {
+    "id": "work-i11",
+    "title": "吉卜力风格海边列车黄昏插画",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i11.svg",
+    "coverUrl": "/placeholders/work-i11.svg",
+    "previewUrl": null,
+    "width": 960,
+    "height": 540,
+    "aspectRatio": "16:9",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney Niji 6",
+    "promptZh": "围绕“吉卜力风格海边列车黄昏插画”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 吉卜力风格海边列车黄昏插画, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“吉卜力风格海边列车黄昏插画”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "16:9",
+      "模型版本": "Midjourney Niji 6",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313425"
+    },
+    "notes": "使用 Midjourney Niji 6 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 53,
+    "sceneSlug": "short-drama",
+    "styleSlug": "anime-healing",
+    "tags": [
+      "二次元",
+      "治愈",
+      "风景",
+      "插画"
+    ],
+    "viewCount": 5775,
+    "favoriteCount": 141,
+    "copyCount": 330
+  },
+  {
+    "id": "work-i12",
+    "title": "皮克斯风格戴眼镜的柴犬程序员",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i12.svg",
+    "coverUrl": "/placeholders/work-i12.svg",
+    "previewUrl": null,
+    "width": 720,
+    "height": 720,
+    "aspectRatio": "1:1",
+    "duration": null,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.1",
+    "promptZh": "围绕“皮克斯风格戴眼镜的柴犬程序员”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 皮克斯风格戴眼镜的柴犬程序员, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“皮克斯风格戴眼镜的柴犬程序员”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "1:1",
+      "模型版本": "即梦 2.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313562"
+    },
+    "notes": "使用 即梦 2.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 55,
+    "sceneSlug": "character",
+    "styleSlug": "pixar-3d",
+    "tags": [
+      "角色设计",
+      "3D渲染",
+      "萌宠",
+      "头像"
+    ],
+    "viewCount": 5958,
+    "favoriteCount": 130,
+    "copyCount": 306
+  },
+  {
+    "id": "work-i13",
+    "title": "高端机械腕表微距金属拉丝质感",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i13.svg",
+    "coverUrl": "/placeholders/work-i13.svg",
+    "previewUrl": null,
+    "width": 720,
+    "height": 720,
+    "aspectRatio": "1:1",
+    "duration": null,
+    "modelSlug": "flux",
+    "modelVersion": "Flux.1 Pro",
+    "promptZh": "围绕“高端机械腕表微距金属拉丝质感”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 高端机械腕表微距金属拉丝质感, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“高端机械腕表微距金属拉丝质感”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "1:1",
+      "模型版本": "Flux.1 Pro",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313699"
+    },
+    "notes": "使用 Flux.1 Pro 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 57,
+    "sceneSlug": "ecommerce",
+    "styleSlug": "cinematic",
+    "tags": [
+      "产品展示",
+      "腕表",
+      "微距",
+      "奢侈品"
+    ],
+    "viewCount": 6141,
+    "favoriteCount": 119,
+    "copyCount": 282
+  },
+  {
+    "id": "work-i14",
+    "title": "敦煌飞天壁画风飘带舞者视觉",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i14.svg",
+    "coverUrl": "/placeholders/work-i14.svg",
+    "previewUrl": null,
+    "width": 540,
+    "height": 960,
+    "aspectRatio": "9:16",
+    "duration": null,
+    "modelSlug": "jimeng",
+    "modelVersion": "即梦 2.1",
+    "promptZh": "围绕“敦煌飞天壁画风飘带舞者视觉”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 敦煌飞天壁画风飘带舞者视觉, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“敦煌飞天壁画风飘带舞者视觉”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "9:16",
+      "模型版本": "即梦 2.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313836"
+    },
+    "notes": "使用 即梦 2.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 59,
+    "sceneSlug": "guofeng",
+    "styleSlug": "ink-chinese",
+    "tags": [
+      "国风",
+      "敦煌",
+      "壁画",
+      "东方美学"
+    ],
+    "viewCount": 6324,
+    "favoriteCount": 108,
+    "copyCount": 258
+  },
+  {
+    "id": "work-i15",
+    "title": "复古胶片公路旅行夕阳剪影海报",
+    "type": "IMAGE",
+    "status": "PUBLISHED",
+    "isFeatured": false,
+    "mediaUrl": "/placeholders/work-i15.svg",
+    "coverUrl": "/placeholders/work-i15.svg",
+    "previewUrl": null,
+    "width": 800,
+    "height": 600,
+    "aspectRatio": "4:3",
+    "duration": null,
+    "modelSlug": "midjourney",
+    "modelVersion": "Midjourney v6.1",
+    "promptZh": "围绕“复古胶片公路旅行夕阳剪影海报”的核心主体展开精细刻画，置身层次丰富的叙事场景之中，采用高水准商业视觉风格，运用85mm人像/静物定焦构图，自然体积光与细腻明暗过渡凸显质感，8K超清细节呈现。",
+    "promptEn": "Highly detailed visual composition of 复古胶片公路旅行夕阳剪影海报, rich atmospheric environment, commercial studio-grade aesthetic, 85mm prime lens, crisp studio lighting, ultra-detailed 8K texture.",
+    "negativePrompt": "模糊, 低画质, 水印, 多余肢体, 畸变文字, 过曝",
+    "breakdown": [
+      {
+        "category": "主体",
+        "text": "围绕“复古胶片公路旅行夕阳剪影海报”的核心主体展开精细刻画",
+        "note": "明确画面视觉中心与核心元素"
+      },
+      {
+        "category": "场景",
+        "text": "置身层次丰富的叙事场景之中",
+        "note": "交代前景、中景、背景空间层次"
+      },
+      {
+        "category": "风格",
+        "text": "高水准商业视觉风格",
+        "note": "统一色彩倾向与材质写实度"
+      },
+      {
+        "category": "镜头",
+        "text": "85mm人像/静物定焦",
+        "note": "控制景深与透视畸变"
+      },
+      {
+        "category": "光线",
+        "text": "自然体积光与细腻明暗过渡凸显质感",
+        "note": "通过光影层次提升高级感"
+      }
+    ],
+    "params": {
+      "比例": "4:3",
+      "模型版本": "Midjourney v6.1",
+      "分辨率": "2048px",
+      "采样步数": "30",
+      "CFG": "7.0",
+      "Seed": "313973"
+    },
+    "notes": "使用 Midjourney v6.1 实测效果稳定。建议根据具体产品或角色微调主体描述词，保留光线与镜头段落即可快速复用。",
+    "sourceNote": "官方实测精选",
+    "daysAgo": 61,
+    "sceneSlug": "ad-creative",
+    "styleSlug": "film-retro",
+    "tags": [
+      "胶片",
+      "旅行",
+      "夕阳",
+      "情绪"
+    ],
+    "viewCount": 6507,
+    "favoriteCount": 97,
+    "copyCount": 234
+  }
+]

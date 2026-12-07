@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect width="960" height="540" fill="url(#glow)"/>
+  <circle cx="748" cy="140" r="129" fill="#E0F2FE" fill-opacity="0.12"/>
+  <circle cx="211" cy="388" r="97" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="67" y="37" width="128" height="32" rx="16" fill="#000000" fill-opacity="0.32"/>
+  <text x="131" y="58" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="14" font-weight="600" text-anchor="middle">专题合集</text>
+  <text x="76" y="432" fill="#FFFFFF" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="29" font-weight="700">爆款电商产品展示合集</text>
+  <text x="76" y="466" fill="#E0F2FE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="17" opacity="0.92">涵盖美妆、数码、鞋服、饮品的商业级提示词</text>
+</svg>
