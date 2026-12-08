@@ -11,7 +11,8 @@
 - **用户与收藏系统**：NextAuth 邮箱验证码登录（开发期内置万能测试码 `123456`）、收藏/取消收藏、个人中心 `/me` 与我的收藏 `/me/favorites`；预留手机号与微信扫码登录入口。
 - **管理后台 `/admin`**：作品增删改查、批量上下架、本地媒体上传（含内容审核钩子 `moderateMedia()`）、分类/标签管理、专题合集管理。
 - **SEO 与合规**：SSR 渲染、动态作品 `generateMetadata`、自动生成 `sitemap.xml` 与 `robots.txt`、页脚 ICP/公安备案号环境变量配置、用户协议与隐私政策占位页。
-- **开箱即用种子数据**：内置 7 个主流模型（可灵/即梦/海螺/Vidu/Sora/Midjourney/Flux）、6 个场景、8 种风格、**30 条实测示例作品**（15 视频 + 15 图片）及 3 个专题合集。
+- **开箱即用种子数据**：内置 8 个主流模型（可灵/即梦/海螺/Vidu/Sora/Midjourney/Flux/Muse Video）、6 个场景、8 种风格、**235 条实测示例作品**（原有 30 条：15 视频 + 15 图片；另有 205 条 Muse Video 实测提示词，见下）及 4 个专题合集。
+- **Muse Video 提示词数据**：205 条（MV001–MV205）来自 [apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts)，CC-BY-4.0，原始数据在 `data/muse-video-prompts/prompts.json`，转换规则与授权说明见 `data/muse-video-prompts/ATTRIBUTION.md`，转换脚本为 `scripts/convert-muse-video-prompts.py`。每条作品的 `sourceNote` 注明作者与 X 原帖链接。
 
 ## 本地快速启动
 
@@ -22,7 +23,7 @@ cp .env.example .env
 # 2. 安装依赖
 npm install
 
-# 3. 生成 Prisma Client、推送 SQLite 表结构并写入 30 条种子数据
+# 3. 生成 Prisma Client、推送 SQLite 表结构并写入 235 条种子数据
 npm run setup
 
 # 4. 启动开发服务器

@@ -36,6 +36,7 @@ async function main() {
     { name: "Sora", slug: "sora", officialUrl: "https://sora.com/", supportedTypes: "VIDEO", sortOrder: 5 },
     { name: "Midjourney", slug: "midjourney", officialUrl: "https://www.midjourney.com/", supportedTypes: "IMAGE", sortOrder: 6 },
     { name: "Flux", slug: "flux", officialUrl: "https://blackforestlabs.ai/", supportedTypes: "IMAGE", sortOrder: 7 },
+    { name: "Muse Video", slug: "muse", officialUrl: "https://muse.ai/", supportedTypes: "VIDEO", sortOrder: 8 },
   ];
 
   const modelMap = new Map<string, { id: string; officialUrl: string | null }>();
@@ -185,6 +186,13 @@ async function main() {
       description: "聚焦推拉摇移、高速跟拍与强情绪逆光特写，适合 AI 短剧与漫剧创作者快速复刻分镜。",
       workIds: ["work-v03", "work-v06", "work-v09", "work-v11", "work-i05", "work-i11"],
     },
+    {
+      title: "Muse Video 实测提示词精选",
+      slug: "muse-video-picks",
+      cover: "/placeholders/col-cinematic-camera.svg",
+      description: "来自 apimodels/muse-video-prompts（CC-BY-4.0）的 205 条 Muse Video 实测提示词精选，含敦煌飞天群舞、竹林白衣剑舞等古风条目，每条注明作者与 X 原帖。",
+      workIds: ["work-muse-MV001", "work-muse-MV050", "work-muse-MV100", "work-muse-MV106", "work-muse-MV130", "work-muse-MV020"],
+    },
   ];
 
   for (let i = 0; i < collectionsInput.length; i++) {
@@ -204,7 +212,7 @@ async function main() {
     }
   }
 
-  console.log("✅ 种子数据初始化完成：7 个模型、6 个场景、8 个风格、30 条作品、3 个专题合集。");
+  console.log("✅ 种子数据初始化完成：8 个模型、6 个场景、8 个风格、235 条作品、4 个专题合集。");
 }
 
 main()
